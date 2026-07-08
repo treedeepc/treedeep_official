@@ -57,7 +57,7 @@ export function NewsSection() {
         {/* Left: featured card (2/5) with image */}
         <Link
           href={`/news/${featured.slug}`}
-          className="group lg:col-span-2 overflow-hidden rounded-2xl border border-border bg-background transition-all hover:-translate-y-1 hover:shadow-lg"
+          className="group lg:col-span-2 overflow-hidden rounded-2xl border border-border bg-background transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-1 hover:shadow-lg"
         >
           <div className="aspect-[16/10] overflow-hidden bg-slate-100 dark:bg-slate-800">
             <img
@@ -96,7 +96,7 @@ export function NewsSection() {
             <Link
               key={item.id}
               href={`/news/${item.slug}`}
-              className={`group flex gap-4 rounded-xl border border-border bg-background p-5 transition-all hover:-translate-y-0.5 hover:shadow-md ${i === 2 ? 'hidden sm:flex' : ''}`}
+              className={`group flex gap-4 rounded-xl border border-border bg-background p-5 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md ${i === 2 ? 'hidden sm:flex' : ''}`}
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-teal-50 dark:bg-teal-900/20 text-teal-700">
                 <Newspaper className="h-5 w-5" />

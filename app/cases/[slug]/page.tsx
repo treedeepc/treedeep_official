@@ -209,9 +209,9 @@ export default async function CaseDetailPage({ params }: Props) {
               {caseData.resultMetrics.map((metric, index) => (
                 <div
                   key={index}
-                  className="group relative overflow-hidden rounded-2xl border border-border bg-background p-5 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-md sm:p-6"
+                  className="group relative overflow-hidden rounded-2xl border border-border bg-background p-5 text-center shadow-sm transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-md sm:p-6"
                 >
-                  <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary to-accent opacity-0 transition-opacity group-hover:opacity-100" />
+                  <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary to-accent opacity-0 transition-opacity group-active:opacity-100 group-hover:opacity-100" />
                   <p className="text-2xl font-bold text-primary sm:text-3xl">
                     {metric.value}
                   </p>
@@ -262,7 +262,7 @@ export default async function CaseDetailPage({ params }: Props) {
                 <Link
                   key={related.slug}
                   href={`/cases/${related.slug}`}
-                  className="group flex items-start gap-5 rounded-2xl border border-border bg-background p-5 transition-all hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-lg sm:p-6"
+                  className="group flex items-start gap-5 rounded-2xl border border-border bg-background p-5 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-lg sm:p-6"
                 >
                   <div className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${related.gradient}`}>
                     <span className="text-lg font-bold text-white/90">

@@ -25,7 +25,7 @@ export function RelatedItems({ items, title = '相似推荐' }: RelatedItemsProp
           <Link
             key={item.slug}
             href={item.href}
-            className="group rounded-xl border border-border bg-background p-5 transition-all hover:-translate-y-0.5 hover:shadow-md"
+            className="group rounded-xl border border-border bg-background p-5 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md"
           >
             {item.category && (
               <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">

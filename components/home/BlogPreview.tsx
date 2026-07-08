@@ -67,17 +67,17 @@ export function BlogPreview() {
           <Link
             key={post.id}
             href={`/blog/${post.slug}`}
-            className="group flex flex-col overflow-hidden rounded-xl border border-border bg-background transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+            className="group flex flex-col overflow-hidden rounded-xl border border-border bg-background transition-all duration-300 active:scale-[0.98] sm:active:scale-100 hover:-translate-y-1 hover:shadow-lg"
           >
             {/* Cover: background image + gradient overlay */}
             <div className={`relative h-44 bg-gradient-to-br ${post.gradient} overflow-hidden`}>
               <img
                 src={`https://pic.ltywl.top/mn/api.php?blog${post.id}`}
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-110 group-hover:opacity-80"
+                className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-active:scale-110 group-active:opacity-80 group-hover:scale-110 group-hover:opacity-80"
                 loading="lazy"
               />
-              <div className={`absolute inset-0 bg-gradient-to-br ${post.gradient} opacity-70 transition-opacity duration-500 group-hover:opacity-40`} />
+              <div className={`absolute inset-0 bg-gradient-to-br ${post.gradient} opacity-70 transition-opacity duration-500 group-active:opacity-40 group-hover:opacity-40`} />
               <span className="absolute inset-0 flex items-center justify-center text-2xl font-bold text-white/50">
                 {post.category}
               </span>

@@ -126,7 +126,7 @@ export default function ServicesPage() {
               <Link
                 key={service.id}
                 href={`/services/${service.id}`}
-                className={`group relative rounded-2xl border bg-background p-8 transition-all hover:-translate-y-1 hover:shadow-lg ${
+                className={`group relative rounded-2xl border bg-background p-8 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-1 hover:shadow-lg ${
                   service.featured
                     ? 'border-primary/30 ring-1 ring-primary/10'
                     : 'border-border'

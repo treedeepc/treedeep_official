@@ -62,7 +62,7 @@ export function ServicesOverview() {
           return (
             <div
               key={service.title}
-              className={`group relative flex flex-col rounded-xl border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg ${
+              className={`group relative flex flex-col rounded-xl border bg-background p-6 transition-all duration-300 active:scale-[0.98] sm:active:scale-100 hover:-translate-y-1 hover:shadow-lg ${
                 service.featured
                   ? 'border-teal-200 ring-1 ring-teal-100'
                   : 'border-border'

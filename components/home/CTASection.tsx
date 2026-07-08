@@ -22,11 +22,11 @@ export function CTASection() {
               <ArrowRight className="h-5 w-5" />
             </Link>
             <a
-              href="tel:400-888-8888"
+              href="tel:131-6991-9969"
               className="inline-flex items-center justify-center gap-2 text-base font-medium text-white transition-colors hover:text-teal-100"
             >
               <Phone className="h-5 w-5" />
-              400-888-8888
+              131-6991-9969
             </a>
           </div>
         </div>

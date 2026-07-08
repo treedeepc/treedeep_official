@@ -19,7 +19,7 @@ export function PrevNextNav({ prev, next, basePath }: PrevNextNavProps) {
       {prev ? (
         <Link
           href={`${basePath}/${prev.slug}`}
-          className="group flex-1 flex items-center gap-3 rounded-xl border border-border bg-background p-4 transition-all hover:-translate-y-0.5 hover:shadow-md"
+          className="group flex-1 flex items-center gap-3 rounded-xl border border-border bg-background p-4 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md"
         >
           <ArrowLeft className="h-4 w-4 shrink-0 text-muted group-hover:text-primary transition-colors" />
           <div className="min-w-0">
@@ -35,7 +35,7 @@ export function PrevNextNav({ prev, next, basePath }: PrevNextNavProps) {
       {next ? (
         <Link
           href={`${basePath}/${next.slug}`}
-          className="group flex-1 flex items-center justify-end gap-3 rounded-xl border border-border bg-background p-4 transition-all hover:-translate-y-0.5 hover:shadow-md text-right"
+          className="group flex-1 flex items-center justify-end gap-3 rounded-xl border border-border bg-background p-4 transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md text-right"
         >
           <div className="min-w-0">
             <p className="text-xs text-muted mb-0.5">下一篇</p>

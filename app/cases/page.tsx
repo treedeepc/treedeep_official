@@ -207,11 +207,11 @@ function CaseCard({ caseItem }: { caseItem: (typeof allCases)[number] }) {
         <img
           src={`https://pic.ltywl.top/mn/api.php?${caseItem.slug}`}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-110 group-hover:opacity-80"
+          className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-active:scale-110 group-active:opacity-80 group-hover:scale-110 group-hover:opacity-80"
           loading="lazy"
         />
         {/* Gradient tint — fades on hover to reveal image */}
-        <div className={`absolute inset-0 bg-gradient-to-br ${caseItem.gradient} opacity-70 transition-opacity duration-500 group-hover:opacity-40`} />
+        <div className={`absolute inset-0 bg-gradient-to-br ${caseItem.gradient} opacity-70 transition-opacity duration-500 group-active:opacity-40 group-hover:opacity-40`} />
         {/* Decorative circles */}
         <div className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full bg-white/[0.08]" />
         <div className="pointer-events-none absolute -bottom-6 -left-6 h-24 w-24 rounded-full bg-white/[0.06]" />

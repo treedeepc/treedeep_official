@@ -281,7 +281,7 @@ export default function BlogPage() {
                   <Link
                     key={post.id}
                     href={`/blog/${post.slug}`}
-                    className="group flex flex-col rounded-xl border border-border bg-background transition-all hover:-translate-y-0.5 hover:shadow-md overflow-hidden"
+                    className="group flex flex-col rounded-xl border border-border bg-background transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md overflow-hidden"
                   >
                     <div className="aspect-[16/7] overflow-hidden bg-slate-100 dark:bg-slate-800">
                       <img

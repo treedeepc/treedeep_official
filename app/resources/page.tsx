@@ -150,7 +150,7 @@ export default function ResourcesPage() {
             {resources.map((res) => (
               <div
                 key={res.id}
-                className="group flex flex-col rounded-xl border border-border bg-background transition-all hover:-translate-y-0.5 hover:shadow-md"
+                className="group flex flex-col rounded-xl border border-border bg-background transition-all active:scale-[0.98] sm:active:scale-100 hover:-translate-y-0.5 hover:shadow-md"
               >
                 <div className="p-5 flex-1">
                   {/* Header */}
