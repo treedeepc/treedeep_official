@@ -94,6 +94,7 @@ export function HeroSection() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 text-center">
         {/* Text area — pause on hover */}
         <div
+          className="relative min-h-[140px] sm:min-h-[160px]"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -101,10 +102,10 @@ export function HeroSection() {
             <div
               key={i}
               className={cn(
-                'transition-all duration-700 ease-in-out',
+                'absolute inset-x-0 top-0 transition-all duration-700 ease-in-out',
                 i === current
                   ? 'opacity-100 translate-y-0'
-                  : 'opacity-0 translate-y-4 absolute inset-x-0 pointer-events-none',
+                  : 'opacity-0 translate-y-4 pointer-events-none',
               )}
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight">
