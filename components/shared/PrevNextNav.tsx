@@ -15,7 +15,7 @@ interface PrevNextNavProps {
 
 export function PrevNextNav({ prev, next, basePath }: PrevNextNavProps) {
   return (
-    <div className="flex items-stretch gap-4 border-t border-border pt-8">
+    <div className="flex flex-col sm:flex-row items-stretch gap-4 border-t border-border pt-8">
       {prev ? (
         <Link
           href={`${basePath}/${prev.slug}`}

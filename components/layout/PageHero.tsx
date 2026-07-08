@@ -52,7 +52,7 @@ export function PageHero({
   }, [hasRotation, images.length]);
 
   return (
-    <section className="relative py-16 sm:py-20 overflow-hidden">
+    <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden">
       {/* Background images — crossfade + zoom animation */}
       {images.map((img, i) => (
         <div
@@ -73,11 +73,11 @@ export function PageHero({
       <Container className="relative z-10">
         <div className="text-white">
           <Breadcrumb items={breadcrumbItems} variant="light" />
-          <h1 className="mt-8 text-4xl font-bold tracking-tight sm:text-5xl">
+          <h1 className="mt-6 sm:mt-8 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
             {title}
           </h1>
           {description && (
-            <p className="mt-6 max-w-2xl text-lg text-teal-100">
+            <p className="mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg text-teal-100">
               {description}
             </p>
           )}

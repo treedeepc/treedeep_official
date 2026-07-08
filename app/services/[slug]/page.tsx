@@ -243,7 +243,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       {/* Features */}
       <section className="bg-surface py-16 sm:py-20">
         <Container>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             服务内容
           </h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -265,13 +265,13 @@ export default async function ServiceDetailPage({ params }: Props) {
       {/* Process */}
       <section className="py-16 sm:py-20">
         <Container>
-          <h2 className="text-3xl font-bold tracking-tight text-foreground">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             服务流程
           </h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {service.process.map((item) => (
               <div key={item.step} className="relative rounded-xl border border-border p-6">
-                <span className="text-4xl font-bold text-primary/15">{item.step}</span>
+                <span className="text-3xl font-bold text-primary/15 sm:text-4xl">{item.step}</span>
                 <h3 className="mt-2 font-semibold text-foreground">{item.title}</h3>
                 <p className="mt-1 text-sm text-muted">{item.desc}</p>
               </div>
@@ -283,7 +283,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       {/* CTA */}
       <section className="bg-gradient-to-r from-teal-600 to-teal-800 py-16 text-white">
         <Container size="narrow" className="text-center">
-          <h2 className="text-3xl font-bold">需要{service.title}服务？</h2>
+          <h2 className="text-2xl font-bold sm:text-3xl">需要{service.title}服务？</h2>
           <p className="mt-4 text-teal-100">
             联系我们获取免费咨询和定制方案
           </p>

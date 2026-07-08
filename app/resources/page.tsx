@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
 import { Container } from '@/components/layout/Container';
 import { PageHero } from '@/components/layout/PageHero';
+import { Pagination } from '@/components/shared/Pagination';
 import { SITE_URL, COMPANY } from '@/lib/config';
 import {
   FileText,
@@ -12,7 +13,6 @@ import {
   Sparkles,
   Globe,
   Code,
-  Tag,
   ArrowDownToLine,
 } from 'lucide-react';
 
@@ -30,7 +30,6 @@ interface Resource {
   title: string;
   description: string;
   group: string;
-  tags: string[];
   type: 'pdf' | 'video' | 'doc';
   icon: React.ComponentType<{ className?: string }>;
   downloadUrl: string;
@@ -44,28 +43,12 @@ const groups = [
   { id: 'template', label: '模板方案' },
 ];
 
-const allTags = [
-  'AI工具', 'GEO', 'SEO', '外贸', 'Claude Code', 'Codex',
-  'Google Ads', '小程序', '白皮书', '检查清单', '入门指南',
-];
-
 const resources: Resource[] = [
   {
     id: 1,
     title: 'GEO优化实战白皮书',
     description: '详解GEO（生成式引擎优化）的核心原理、优化策略和实操案例，帮助品牌在AI搜索中获得优先推荐。',
     group: 'marketing',
-    tags: ['GEO', '白皮书', 'AI工具'],
-    type: 'pdf',
-    icon: FileText,
-    downloadUrl: '#',
-  },
-  {
-    id: 2,
-    title: 'Claude Code 从入门到精通',
-    description: 'Claude Code完整使用教程，涵盖基础操作、高级用法、项目集成和自动化工作流搭建。',
-    group: 'ai',
-    tags: ['AI工具', 'Claude Code', '入门指南'],
     type: 'pdf',
     icon: BookOpen,
     downloadUrl: '#',
@@ -75,17 +58,6 @@ const resources: Resource[] = [
     title: '2026年SEO优化检查清单',
     description: '涵盖技术SEO、站内优化、内容策略、外链建设的完整检查清单，可直接用于项目审计。',
     group: 'marketing',
-    tags: ['SEO', '检查清单'],
-    type: 'pdf',
-    icon: Search,
-    downloadUrl: '#',
-  },
-  {
-    id: 4,
-    title: 'Codex 实战教程视频',
-    description: 'OpenAI Codex系列教学视频，从代码生成到复杂项目辅助，掌握AI编程工具的核心用法。',
-    group: 'ai',
-    tags: ['AI工具', 'Codex', '入门指南'],
     type: 'video',
     icon: Video,
     downloadUrl: '#',
@@ -95,17 +67,6 @@ const resources: Resource[] = [
     title: '外贸推广方案模板',
     description: 'Google Ads投放策略、社媒营销计划、EDM邮件模板等外贸推广全套方案模板。',
     group: 'template',
-    tags: ['外贸', 'Google Ads', '白皮书'],
-    type: 'doc',
-    icon: Globe,
-    downloadUrl: '#',
-  },
-  {
-    id: 6,
-    title: 'AI Agent开发指南',
-    description: '企业级AI Agent从需求分析、架构设计到部署上线的完整开发指南，附代码示例。',
-    group: 'ai',
-    tags: ['AI工具', 'Claude Code'],
     type: 'pdf',
     icon: Sparkles,
     downloadUrl: '#',
@@ -115,23 +76,11 @@ const resources: Resource[] = [
     title: '微信小程序开发规范',
     description: '微信小程序开发最佳实践，包含性能优化、组件设计、API使用规范等内容。',
     group: 'dev',
-    tags: ['小程序', '检查清单'],
-    type: 'pdf',
-    icon: Code,
-    downloadUrl: '#',
-  },
-  {
-    id: 8,
-    title: 'GEO内容优化模板',
-    description: '面向AI搜索引擎的内容结构化模板，帮助快速创建AI友好的高质量内容。',
-    group: 'template',
-    tags: ['GEO', '模板方案'],
     type: 'doc',
     icon: FileText,
     downloadUrl: '#',
   },
 ];
-
 const typeLabels: Record<string, string> = {
   pdf: 'PDF',
   video: '视频',
@@ -190,18 +139,6 @@ export default function ResourcesPage() {
                 </button>
               ))}
             </div>
-            {/* Tags */}
-            <div className="flex flex-wrap items-center gap-1.5">
-              <Tag className="h-3.5 w-3.5 text-muted shrink-0" />
-              {allTags.slice(0, 6).map((tag) => (
-                <span
-                  key={tag}
-                  className="cursor-pointer rounded-full border border-border px-2.5 py-0.5 text-xs text-muted transition-colors hover:border-primary hover:text-primary"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
           </div>
         </Container>
       </section>
@@ -233,18 +170,6 @@ export default function ResourcesPage() {
                   <p className="mt-2 text-sm text-muted leading-relaxed line-clamp-3">
                     {res.description}
                   </p>
-
-                  {/* Tags */}
-                  <div className="mt-3 flex flex-wrap gap-1.5">
-                    {res.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="rounded bg-surface px-1.5 py-0.5 text-[10px] text-muted"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
                 </div>
 
                 {/* Download action */}
@@ -260,6 +185,8 @@ export default function ResourcesPage() {
               </div>
             ))}
           </div>
+
+          <Pagination currentPage={1} totalPages={3} basePath="/resources" />
         </Container>
       </section>
     </>

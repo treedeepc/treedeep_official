@@ -74,7 +74,7 @@ export default function ContactPage() {
 
             {/* Contact Form */}
             <div className="lg:col-span-3">
-              <div className="rounded-2xl border border-border p-8">
+              <div className="rounded-2xl border border-border p-5 sm:p-8">
                 <div className="flex items-center gap-2">
                   <MessageCircle className="h-5 w-5 text-primary" />
                   <h2 className="text-2xl font-bold text-foreground">在线咨询</h2>

@@ -53,7 +53,7 @@ export function HeroSection() {
   const goTo = (index: number) => setCurrent(index);
 
   return (
-    <section className="relative min-h-[110vh] flex items-center justify-center">
+    <section className="relative min-h-[85vh] sm:min-h-[100vh] lg:min-h-[110vh] flex items-center justify-center">
       {/* Background layers — overflow hidden */}
       <div className="absolute inset-0 overflow-hidden">
         {/* Background images — crossfade */}
@@ -91,7 +91,7 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 text-center">
         {/* Text area — pause on hover */}
         <div
           onMouseEnter={() => setPaused(true)}
@@ -141,7 +141,7 @@ export function HeroSection() {
 
         {/* Dot indicators — pause on hover */}
         <div
-          className="mt-12 flex items-center justify-center gap-2.5"
+          className="mt-8 sm:mt-12 flex items-center justify-center gap-3 sm:gap-2.5"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -150,15 +150,19 @@ export function HeroSection() {
               key={i}
               type="button"
               onClick={() => goTo(i)}
-              className={cn(
-                'h-2 rounded-full transition-all duration-300',
-                i === current
-                  ? 'w-8 bg-white'
-                  : 'w-2 bg-white/40 hover:bg-white/60',
-              )}
+              className="p-[18px] -m-[18px] flex items-center justify-center"
               aria-label={`切换到第 ${i + 1} 张`}
               aria-current={i === current ? 'true' : undefined}
-            />
+            >
+              <span
+                className={cn(
+                  'rounded-full transition-all duration-300',
+                  i === current
+                    ? 'h-2 w-8 bg-white'
+                    : 'h-2 w-2 bg-white/40 hover:bg-white/60',
+                )}
+              />
+            </button>
           ))}
         </div>
       </div>

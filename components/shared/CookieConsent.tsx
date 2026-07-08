@@ -145,14 +145,14 @@ export function CookieConsent() {
         )}
       >
         <div className="bg-background/95 backdrop-blur-lg border-t border-border shadow-[0_-4px_20px_rgba(0,0,0,0.1)]">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3 sm:py-4">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
               {/* Icon + Text */}
-              <div className="flex items-start gap-3 flex-1">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+              <div className="flex items-start gap-2.5 sm:gap-3 flex-1">
+                <div className="hidden sm:flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
                   <Cookie className="h-5 w-5 text-primary" />
                 </div>
-                <p className="text-sm text-foreground leading-relaxed">
+                <p className="text-xs sm:text-sm text-foreground leading-relaxed">
                   本站使用Cookie和类似技术来改善您的浏览体验、分析网站流量并提供个性化内容。
                   详见
                   <Link href="/privacy" className="text-primary underline underline-offset-2 hover:text-primary-dark ml-1">
@@ -163,21 +163,21 @@ export function CookieConsent() {
               </div>
 
               {/* Actions */}
-              <div className="flex items-center gap-2 shrink-0 sm:ml-4">
+              <div className="flex items-center gap-2 shrink-0 w-full sm:w-auto">
                 <button
                   type="button"
                   onClick={handleReject}
-                  className="rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted hover:bg-surface transition-colors"
+                  className="flex-1 sm:flex-none rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted hover:bg-surface transition-colors"
                 >
                   拒绝
                 </button>
 
                 {/* Accept button with dropdown */}
-                <div className="relative" ref={dropdownRef}>
+                <div className="relative flex-1 sm:flex-none" ref={dropdownRef}>
                   <button
                     type="button"
                     onClick={handleAcceptAll}
-                    className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-primary to-primary-light px-6 py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition-all hover:shadow-lg"
+                    className="inline-flex items-center justify-center gap-2 w-full sm:w-auto rounded-lg bg-gradient-to-r from-primary to-primary-light px-5 sm:px-6 py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition-all hover:shadow-lg"
                   >
                     接受全部
                     <span className="h-4 w-px bg-white/30" />

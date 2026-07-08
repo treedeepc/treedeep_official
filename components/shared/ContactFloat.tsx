@@ -22,7 +22,7 @@ export function ContactFloat() {
     <Link
       href="/contact"
       className={cn(
-        'fixed bottom-44 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full text-white shadow-lg transition-all duration-300 hover:shadow-xl active:scale-95',
+        'fixed bottom-36 sm:bottom-44 right-4 sm:right-6 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full text-white shadow-lg transition-all duration-300 hover:shadow-xl active:scale-95',
         visible
           ? 'translate-y-0 opacity-100'
           : 'translate-y-4 pointer-events-none opacity-0',

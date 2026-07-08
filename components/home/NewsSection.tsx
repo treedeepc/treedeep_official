@@ -92,11 +92,11 @@ export function NewsSection() {
 
         {/* Right: 3 items stacked (3/5), height matches left */}
         <div className="lg:col-span-3 grid grid-rows-3 gap-4 h-full">
-          {rest.map((item) => (
+          {rest.map((item, i) => (
             <Link
               key={item.id}
               href={`/news/${item.slug}`}
-              className="group flex gap-4 rounded-xl border border-border bg-background p-5 transition-all hover:-translate-y-0.5 hover:shadow-md"
+              className={`group flex gap-4 rounded-xl border border-border bg-background p-5 transition-all hover:-translate-y-0.5 hover:shadow-md ${i === 2 ? 'hidden sm:flex' : ''}`}
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-teal-50 dark:bg-teal-900/20 text-teal-700">
                 <Newspaper className="h-5 w-5" />

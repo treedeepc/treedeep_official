@@ -94,7 +94,7 @@ export default async function CaseDetailPage({ params }: Props) {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-teal-700 to-teal-900 py-20 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-br from-teal-700 to-teal-900 py-12 sm:py-16 lg:py-20 text-white">
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-white/[0.03]" />
           <div className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-white/[0.04]" />
@@ -152,7 +152,7 @@ export default async function CaseDetailPage({ params }: Props) {
             label="项目背景"
             title="客户挑战"
           />
-          <div className="mt-8 rounded-2xl border border-border bg-surface p-8">
+          <div className="mt-8 rounded-2xl border border-border bg-surface p-5 sm:p-8">
             <p className="text-base leading-relaxed text-muted sm:text-lg">
               {caseData.challenge}
             </p>

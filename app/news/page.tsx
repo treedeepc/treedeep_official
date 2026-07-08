@@ -162,16 +162,18 @@ export default async function NewsPage({ searchParams }: Props) {
               <Link
                 key={item.id}
                 href={`/news/${item.slug}`}
-                className="group flex items-center gap-4 rounded-lg border border-border bg-background px-5 py-4 transition-all hover:shadow-sm"
+                className="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 rounded-lg border border-border bg-background px-5 py-4 transition-all hover:shadow-sm"
               >
-                <span className="flex items-center gap-1 shrink-0 text-xs text-muted w-24">
+                <div className="flex items-center gap-2 sm:contents">
+                <span className="flex items-center gap-1 shrink-0 text-xs text-muted sm:w-24">
                   <Calendar className="h-3 w-3" />
                   {item.date}
                 </span>
                 <span className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ${categoryColors[item.category] || 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300'}`}>
                   {item.category}
                 </span>
-                <h4 className="flex-1 text-sm font-medium text-foreground group-hover:text-primary transition-colors truncate">
+                </div>
+                <h4 className="flex-1 text-sm font-medium text-foreground group-hover:text-primary transition-colors line-clamp-1 sm:truncate">
                   {item.title}
                 </h4>
                 <ArrowRight className="hidden sm:block h-3.5 w-3.5 shrink-0 text-muted opacity-0 group-hover:opacity-100 transition-opacity" />

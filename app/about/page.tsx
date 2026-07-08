@@ -53,7 +53,7 @@ export default function AboutPage() {
         <Container>
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
-              <h2 className="text-3xl font-bold tracking-tight text-foreground">
+              <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                 用AI技术，驱动商业增长
               </h2>
               <p className="mt-6 text-lg leading-relaxed text-muted">
@@ -66,7 +66,7 @@ export default function AboutPage() {
                 我们都能提供专业、高效、可量化的解决方案。
               </p>
             </div>
-            <div className="relative h-80 rounded-2xl bg-gradient-to-br from-teal-50 dark:from-teal-950 to-cyan-50 dark:to-cyan-950 flex items-center justify-center">
+            <div className="relative h-60 sm:h-80 rounded-2xl bg-gradient-to-br from-teal-50 dark:from-teal-950 to-cyan-50 dark:to-cyan-950 flex items-center justify-center">
               <div className="text-center">
                 <div className="text-6xl font-bold text-primary">{COMPANY.founded}</div>
                 <div className="mt-2 text-lg text-muted">创立于深圳</div>
@@ -80,7 +80,7 @@ export default function AboutPage() {
       <section className="bg-surface py-16 sm:py-20">
         <Container>
           <div className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-2xl bg-background p-8 shadow-sm">
+            <div className="rounded-2xl bg-background p-5 sm:p-8 shadow-sm">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10">
                 <Target className="h-6 w-6 text-primary" />
               </div>
@@ -89,7 +89,7 @@ export default function AboutPage() {
                 让AI技术触手可及，帮助每一家企业实现数字化转型，在智能时代保持竞争优势。
               </p>
             </div>
-            <div className="rounded-2xl bg-background p-8 shadow-sm">
+            <div className="rounded-2xl bg-background p-5 sm:p-8 shadow-sm">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10">
                 <Eye className="h-6 w-6 text-primary" />
               </div>
@@ -105,7 +105,7 @@ export default function AboutPage() {
       {/* Core Values */}
       <section className="py-16 sm:py-20">
         <Container>
-          <h2 className="text-center text-3xl font-bold tracking-tight text-foreground">
+          <h2 className="text-center text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             核心价值观
           </h2>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -125,7 +125,7 @@ export default function AboutPage() {
       {/* Milestones */}
       <section className="bg-surface py-16 sm:py-20">
         <Container size="narrow">
-          <h2 className="text-center text-3xl font-bold tracking-tight text-foreground">
+          <h2 className="text-center text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             发展历程
           </h2>
           <div className="relative mt-12">

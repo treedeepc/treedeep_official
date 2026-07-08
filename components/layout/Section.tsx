@@ -15,7 +15,7 @@ export function Section({ children, className, id, title, description, align = '
   const sizeClasses = {
     sm: 'py-12 sm:py-16',
     default: 'py-16 sm:py-20',
-    lg: 'py-20 sm:py-28',
+    lg: 'py-14 sm:py-20 lg:py-28',
   };
 
   return (

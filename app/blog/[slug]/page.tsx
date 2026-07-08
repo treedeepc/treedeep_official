@@ -218,7 +218,7 @@ export default async function BlogDetailPage({ params }: Props) {
             />
 
             {/* Comments Section */}
-            <section className="mt-12 rounded-xl border border-border p-6">
+            <section className="mt-12 rounded-xl border border-border p-4 sm:p-6">
               <h2 className="flex items-center gap-2 text-lg font-bold text-foreground">
                 <MessageSquare className="h-5 w-5" />
                 评论

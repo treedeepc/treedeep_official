@@ -26,7 +26,7 @@ export function BackToTop() {
       type="button"
       onClick={scrollToTop}
       className={cn(
-        'fixed bottom-24 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-all duration-300 hover:bg-primary-dark hover:shadow-xl active:scale-95',
+        'fixed bottom-20 sm:bottom-24 right-4 sm:right-6 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-all duration-300 hover:bg-primary-dark hover:shadow-xl active:scale-95',
         visible
           ? 'translate-y-0 opacity-100'
           : 'translate-y-4 pointer-events-none opacity-0',

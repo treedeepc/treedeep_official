@@ -84,8 +84,17 @@ export function Header() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = mobileMenuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    if (mobileMenuOpen) {
+      document.body.style.overflow = 'hidden';
+      document.documentElement.style.overflowX = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+      document.documentElement.style.overflowX = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+      document.documentElement.style.overflowX = '';
+    };
   }, [mobileMenuOpen]);
 
   const closeMobileMenu = useCallback(() => setMobileMenuOpen(false), []);
@@ -103,14 +112,15 @@ export function Header() {
     href === '/' ? pathname === '/' : pathname.startsWith(href);
 
   return (
+    <>
     <header
       className={cn(
-        'sticky top-0 z-50 w-full backdrop-blur-lg transition-shadow duration-300',
-        scrolled ? 'bg-background/90 shadow-md' : 'bg-background/70',
+        'sticky top-0 z-50 w-full backdrop-blur-xl transition-shadow duration-300 bg-background/80',
+        scrolled ? 'shadow-md' : '',
       )}
     >
       {/* 3-column grid: logo | nav (centered) | actions */}
-      <div className="mx-auto flex max-w-7xl items-center px-4 sm:px-6 lg:px-8 h-16">
+      <div className="mx-auto flex max-w-7xl items-center justify-between md:justify-start gap-4 px-4 sm:px-6 lg:px-8 h-16">
         {/* Logo */}
         <Link
           href="/"
@@ -245,7 +255,7 @@ export function Header() {
         {/* Mobile toggle */}
         <button
           type="button"
-          className="inline-flex md:hidden items-center justify-center ml-auto rounded-lg p-2 text-muted hover:bg-accent hover:text-foreground transition-colors"
+          className="inline-flex md:hidden items-center justify-center rounded-lg p-2 text-muted hover:bg-accent hover:text-foreground transition-colors"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-expanded={mobileMenuOpen}
           aria-controls="mobile-menu"
@@ -254,6 +264,7 @@ export function Header() {
           {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
+    </header>
 
       {/* Mobile overlay */}
       <div
@@ -270,7 +281,9 @@ export function Header() {
         id="mobile-menu"
         className={cn(
           'fixed inset-y-0 right-0 z-50 w-full max-w-sm bg-background shadow-xl transition-transform duration-300 ease-in-out md:hidden',
-          mobileMenuOpen ? 'translate-x-0' : 'translate-x-full',
+          mobileMenuOpen
+            ? 'translate-x-0'
+            : 'translate-x-full pointer-events-none',
         )}
         role="dialog"
         aria-modal="true"
@@ -334,7 +347,7 @@ export function Header() {
           </ul>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
 
